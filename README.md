@@ -1,34 +1,45 @@
-Superstore Sales Analysis
+Superstore Sales Analysis Dashboard
 
 Project Overview
-This project analyzes Superstore sales data using Python and Power BI to identify sales trends, 
-profitable categories, regional performance, and customer behavior.
+
+An end-to-end Sales Analysis project using Python and Power BI to analyze sales, profit, products, regions, and customer segments.
 
 Tools & Technologies
+
 - Python
 - Pandas
 - Matplotlib
-- Seaborn
 - Power BI
-- Google Colab
+- Excel / CSV
 
-Key Analysis
-- Sales and Profit Analysis
-- Category-wise Sales
-- Region-wise Sales
-- Top 10 Best-Selling Products
-- Monthly Sales Trends
-- Customer Segment Analysis
+Key Performance Indicators (KPIs)
 
-Key KPIs
 - Total Sales
 - Total Profit
 - Total Orders
 - Total Quantity
 
-Project Files
-- Superstore_Sales_Analysis.ipynb
-- Superstore_Cleaned.csv
+Analysis Performed
 
-Author
-BCA Student | Aspiring Data Analyst
+- Sales by Category
+- Sales by Region
+- Monthly Sales Trend
+- Profit by Category
+- Top 10 Products by Sales
+- Sales by Customer Segment
+
+Interactive Features
+
+- Year Filter
+- Region Filter
+- Category Filter
+
+Project Files
+
+- Superstore_Sales_Dashboard.pbix
+- Superstore_Cleaned.csv
+- Dashboard Screenshots
+
+Project Objective
+
+To transform raw sales data into meaningful insights through data cleaning, visualization, and interactive dashboard reporting.
